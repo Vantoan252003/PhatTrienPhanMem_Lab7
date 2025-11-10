@@ -1,0 +1,11 @@
+C:\Users\VanToan123\source\repos\1150080040_NguyenVanToan_Lab7\1150080040_NguyenVanToan_Lab7\bin\Debug\1150080040_NguyenVanToan_Lab7.exe.config
+C:\Users\VanToan123\source\repos\1150080040_NguyenVanToan_Lab7\1150080040_NguyenVanToan_Lab7\bin\Debug\1150080040_NguyenVanToan_Lab7.exe
+C:\Users\VanToan123\source\repos\1150080040_NguyenVanToan_Lab7\1150080040_NguyenVanToan_Lab7\bin\Debug\1150080040_NguyenVanToan_Lab7.pdb
+C:\Users\VanToan123\source\repos\1150080040_NguyenVanToan_Lab7\1150080040_NguyenVanToan_Lab7\obj\Debug\1150080040_NguyenVanToan_Lab7.csproj.AssemblyReference.cache
+C:\Users\VanToan123\source\repos\1150080040_NguyenVanToan_Lab7\1150080040_NguyenVanToan_Lab7\obj\Debug\_1150080040_NguyenVanToan_Lab7.Properties.Resources.resources
+C:\Users\VanToan123\source\repos\1150080040_NguyenVanToan_Lab7\1150080040_NguyenVanToan_Lab7\obj\Debug\1150080040_NguyenVanToan_Lab7.csproj.GenerateResource.cache
+C:\Users\VanToan123\source\repos\1150080040_NguyenVanToan_Lab7\1150080040_NguyenVanToan_Lab7\obj\Debug\1150080040_NguyenVanToan_Lab7.csproj.CoreCompileInputs.cache
+C:\Users\VanToan123\source\repos\1150080040_NguyenVanToan_Lab7\1150080040_NguyenVanToan_Lab7\obj\Debug\1150080040_NguyenVanToan_Lab7.exe
+C:\Users\VanToan123\source\repos\1150080040_NguyenVanToan_Lab7\1150080040_NguyenVanToan_Lab7\obj\Debug\1150080040_NguyenVanToan_Lab7.pdb
+C:\Users\VanToan123\source\repos\1150080040_NguyenVanToan_Lab7\1150080040_NguyenVanToan_Lab7\bin\Debug\QuanLySach.mdf
+C:\Users\VanToan123\source\repos\1150080040_NguyenVanToan_Lab7\1150080040_NguyenVanToan_Lab7\bin\Debug\QuanLySach_log.ldf

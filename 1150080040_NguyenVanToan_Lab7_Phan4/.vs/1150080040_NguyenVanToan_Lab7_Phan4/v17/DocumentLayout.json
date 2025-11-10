@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\VanToan123\\source\\repos\\1150080040_NguyenVanToan_Lab7_Phan4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70ACEF5B-69CC-4E92-8F94-9494EA94F9E5}|1150080040_NguyenVanToan_Lab7_Phan4\\1150080040_NguyenVanToan_Lab7_Phan4.csproj|c:\\users\\vantoan123\\source\\repos\\1150080040_nguyenvantoan_lab7_phan4\\1150080040_nguyenvantoan_lab7_phan4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70ACEF5B-69CC-4E92-8F94-9494EA94F9E5}|1150080040_NguyenVanToan_Lab7_Phan4\\1150080040_NguyenVanToan_Lab7_Phan4.csproj|solutionrelative:1150080040_nguyenvantoan_lab7_phan4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\VanToan123\\AppData\\Local\\Temp\\z5ipoezu..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\VanToan123\\AppData\\Local\\Temp\\udrvsp1t..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70ACEF5B-69CC-4E92-8F94-9494EA94F9E5}|1150080040_NguyenVanToan_Lab7_Phan4\\1150080040_NguyenVanToan_Lab7_Phan4.csproj|c:\\users\\vantoan123\\source\\repos\\1150080040_nguyenvantoan_lab7_phan4\\1150080040_nguyenvantoan_lab7_phan4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{70ACEF5B-69CC-4E92-8F94-9494EA94F9E5}|1150080040_NguyenVanToan_Lab7_Phan4\\1150080040_NguyenVanToan_Lab7_Phan4.csproj|solutionrelative:1150080040_nguyenvantoan_lab7_phan4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\VanToan123\\AppData\\Local\\Temp\\udrvsp1t..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\VanToan123\\AppData\\Local\\Temp\\udrvsp1t..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\VanToan123\\AppData\\Local\\Temp\\z5ipoezu..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\VanToan123\\AppData\\Local\\Temp\\z5ipoezu..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SQLQuery2.sql ",
+              "DocumentMoniker": "C:\\Users\\VanToan123\\AppData\\Local\\Temp\\z5ipoezu..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\z5ipoezu..sql",
+              "ToolTip": "SQLQuery2.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-02T17:50:58.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\VanToan123\\source\\repos\\1150080040_NguyenVanToan_Lab7_Phan4\\1150080040_NguyenVanToan_Lab7_Phan4\\Form1.cs",
+              "RelativeDocumentMoniker": "1150080040_NguyenVanToan_Lab7_Phan4\\Form1.cs",
+              "ToolTip": "C:\\Users\\VanToan123\\source\\repos\\1150080040_NguyenVanToan_Lab7_Phan4\\1150080040_NguyenVanToan_Lab7_Phan4\\Form1.cs",
+              "RelativeToolTip": "1150080040_NguyenVanToan_Lab7_Phan4\\Form1.cs",
+              "ViewState": "AQIAAHoCAAAAAAAAAAAowOcCAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T17:32:58.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\VanToan123\\AppData\\Local\\Temp\\udrvsp1t..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\udrvsp1t..sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-02T17:30:53.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\VanToan123\\source\\repos\\1150080040_NguyenVanToan_Lab7_Phan4\\1150080040_NguyenVanToan_Lab7_Phan4\\Form1.cs",
+              "RelativeDocumentMoniker": "1150080040_NguyenVanToan_Lab7_Phan4\\Form1.cs",
+              "ToolTip": "C:\\Users\\VanToan123\\source\\repos\\1150080040_NguyenVanToan_Lab7_Phan4\\1150080040_NguyenVanToan_Lab7_Phan4\\Form1.cs [Design]",
+              "RelativeToolTip": "1150080040_NguyenVanToan_Lab7_Phan4\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T17:29:57.898Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
